@@ -1,21 +1,24 @@
 # Durga Rajan
 
-I lead application delivery and work on Python APIs, cloud infrastructure and AI-assisted document workflows. My background includes engineering delivery at IBM and US healthcare applications at Zyter TruCare. I’m based in Bengaluru and open to international opportunities.
+I lead application delivery and work with Python APIs, cloud infrastructure and AI-assisted document workflows. Based in Bengaluru and open to international opportunities.
+
+My 12 years of professional experience include 8+ years from IBM onwards and 1 year and 4 months as a Technical Lead. I managed 15 direct reports and had delivery responsibility across a wider team of approximately 30 people.
 
 ## Two decisions you can reproduce
 
-### [When should a release stop?](https://github.com/durgashree03-rgb/intake-platform)
+| Decision | What to inspect |
+| --- | --- |
+| [Can we trust the intake numbers?](https://github.com/durgashree03-rgb/intake-platform) | A synthetic referral arrives twice. The FastAPI service retrieves review rules and a human checks the draft. Replay a data batch and watch the service respond when the model times out. [Measurements and incident drill](https://github.com/durgashree03-rgb/intake-platform/blob/main/OPERATIONS.md) · [Extraction misses](https://github.com/durgashree03-rgb/intake-platform/blob/main/EVALUATION.md) · [CI](https://github.com/durgashree03-rgb/intake-platform/actions) |
+| [When is it safe to switch regions?](https://github.com/durgashree03-rgb/regional-recovery) | A backup may be complete and already too old. Try stale data, a corrupt page and two operators making competing changes. [Recovery design](https://github.com/durgashree03-rgb/regional-recovery/blob/main/CUTOVER.md) · [CI](https://github.com/durgashree03-rgb/regional-recovery/actions) |
 
-A synthetic referral arrives twice. A reviewer needs the missing information, and the reporting team needs an accurate count. The FastAPI service retrieves review rules, the PostgreSQL pipeline handles replays, and the outage drill shows how one more error changes a release decision.
+## What I learned about delivery
 
-[Architecture and delivery plan](https://github.com/durgashree03-rgb/intake-platform/blob/main/DELIVERY.md) · [Extraction failure analysis](https://github.com/durgashree03-rgb/intake-platform/blob/main/EVALUATION.md) · [Test runs](https://github.com/durgashree03-rgb/intake-platform/actions)
+**IBM · When stakeholder interest and launch readiness differ.** I worked with project directors on an internal initiative and received positive feedback. A wider rollout did not proceed because of security constraints. My takeaway is to agree with security and the sponsor on the evidence required for release before promising a date. In the recovery exercise, an operator can show exactly which check blocked promotion.
 
-### [Is a backup safe to promote?](https://github.com/durgashree03-rgb/regional-recovery)
+**Zyter TruCare · When a fast response still needs review.** My healthcare application work included authorization APIs, PostgreSQL and AI-assisted document workflows. A quick response can still leave a reviewer with missing information. In the independent example above, I measure missing fields separately from service availability and keep the final decision with a person.
 
-An AWS training lab led to an independent Python recovery drill. Break the copy, make it stale or mark it pending. The drill shows why the current version should remain available. Terraform plan tests check the proposed recovery policy without creating cloud resources.
+## Training and project boundaries
 
-[Recovery decisions and risk register](https://github.com/durgashree03-rgb/regional-recovery/blob/main/OPERATIONS.md) · [Test runs](https://github.com/durgashree03-rgb/regional-recovery/actions)
+Intellipaat coursework includes AWS, DevOps, Python and SQL. My academic DevOps work uses Docker, Jenkins, Ansible, Terraform and Kubernetes. A separate iHUB DivyaSampark, IIT Roorkee cloud and DevOps project is awaiting evaluation. Original coursework stays private.
 
-## Training and scope
-
-Intellipaat coursework includes AWS, DevOps, Python and SQL. My academic DevOps work uses Docker, Jenkins, Ansible, Terraform and Kubernetes. The original coursework stays private. These public projects use synthetic examples and AI-assisted development. They demonstrate design and test decisions independently of employer systems.
+The public demonstrations use synthetic data and AI-assisted development. I keep employer implementations and business records out of these examples.

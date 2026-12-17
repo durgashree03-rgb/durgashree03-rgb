@@ -2,14 +2,22 @@
 
 I lead application delivery and work with Python APIs, cloud infrastructure and AI-assisted document workflows. Based in Bengaluru and open to international opportunities.
 
-My 12 years of professional experience include 8+ years from IBM onwards and 1 year and 4 months as a Technical Lead. I managed 15 direct reports and had delivery responsibility across a wider team of approximately 30 people.
+My 12 years of professional experience include 8+ years from IBM onwards and 1 year and 4 months as a Technical Lead. At Zyter TruCare, I managed 15 direct reports and had delivery responsibility across a wider team of approximately 30 people.
+
+## How I led delivery at Zyter
+
+I managed coverage when emergency leave affected critical deliveries. When work stalled, I identified technical blockers and worked alongside developers to resolve them. I kept stakeholders informed about delivery risks while working toward committed deadlines.
+
+I reassigned critical tasks when needed and discussed individual performance concerns privately. I also mentored early-career developers toward independent task ownership.
+
+[Read four anonymised leadership case studies](https://github.com/durgashree03-rgb/durgashree03-rgb/blob/main/LEADERSHIP.md)
 
 ## Two decisions you can reproduce
 
 | Decision | What to inspect |
 | --- | --- |
 | [Can we trust the intake numbers?](https://github.com/durgashree03-rgb/intake-platform) | A synthetic referral arrives twice. The FastAPI service retrieves review rules and a human checks the draft. Replay a data batch and watch the service respond when the model times out. [Measurements and incident drill](https://github.com/durgashree03-rgb/intake-platform/blob/main/OPERATIONS.md) · [Extraction misses](https://github.com/durgashree03-rgb/intake-platform/blob/main/EVALUATION.md) · [CI](https://github.com/durgashree03-rgb/intake-platform/actions) |
-| [When is it safe to switch regions?](https://github.com/durgashree03-rgb/regional-recovery) | A backup may be complete and already too old. Try stale data, a corrupt page and two operators making competing changes. [Recovery design](https://github.com/durgashree03-rgb/regional-recovery/blob/main/CUTOVER.md) · [CI](https://github.com/durgashree03-rgb/regional-recovery/actions) |
+| [When is it safe to switch regions?](https://github.com/durgashree03-rgb/regional-recovery) | A backup may be complete and already too old. Try stale data, a corrupt page and two operators making competing changes. [Restore benchmark](https://github.com/durgashree03-rgb/regional-recovery/blob/main/RESTORE.md) · [Recovery design](https://github.com/durgashree03-rgb/regional-recovery/blob/main/CUTOVER.md) · [CI](https://github.com/durgashree03-rgb/regional-recovery/actions) |
 
 ## What I learned about delivery
 

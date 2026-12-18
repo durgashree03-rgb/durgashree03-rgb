@@ -25,8 +25,8 @@ I reassigned critical tasks when needed and discussed individual performance con
 
 **Zyter TruCare · When a fast response still needs review.** My healthcare application work included authorization APIs, PostgreSQL and AI-assisted document workflows. A quick response can still leave a reviewer with missing information. In the independent example above, I measure missing fields separately from service availability and keep the final decision with a person.
 
-## Training and project boundaries
+## Education and project scope
 
-Intellipaat coursework includes AWS, DevOps, Python and SQL. My academic DevOps work uses Docker, Jenkins, Ansible, Terraform and Kubernetes. A separate iHUB DivyaSampark, IIT Roorkee cloud and DevOps project is awaiting evaluation. Original coursework stays private.
+iHUB DivyaSampark, IIT Roorkee issued my [Executive Post Graduate Certification in Cloud Computing and DevOps](https://tih.iitr.ac.in/certificate/intellipaat/IPTIH25050332.png) on 5 June 2025 (credential IPTIH25050332).
 
-The public demonstrations use synthetic data and AI-assisted development. I keep employer implementations and business records out of these examples.
+My Intellipaat training covered AWS, DevOps, Python and SQL. I used Docker, Jenkins, Ansible, Terraform and Kubernetes in coursework. The projects here are independent, AI-assisted demonstrations using synthetic data. I keep course submissions, employer code and business records private.

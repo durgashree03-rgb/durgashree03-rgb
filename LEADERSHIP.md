@@ -1,37 +1,38 @@
 # Engineering leadership in application delivery
 
-I managed 15 direct reports and had delivery responsibility across approximately 30 people. These anonymised case studies describe recurring decisions I made as a Technical Lead at Zyter. They draw on my working practices across deliveries. Each section focuses on one management decision.
+These anonymised examples describe recurring decisions. They contain no employer data, internal code, client records or patient information.
 
-## 1. Who covers critical work when availability changes?
+I managed 15 direct reports and coordinated delivery across a wider group of about 30 people. My work spanned backend services, data processing and an Angular frontend. I planned sprints with engineering and QA and coordinated release readiness with user acceptance testing teams.
 
-I managed team availability during critical deliveries, including emergency leave. When availability changed, I looked at which commitments depended on the person who was away. Where a task needed immediate attention, I reassigned it to someone who could take it forward.
+## 1. Covering critical work during emergency leave
 
-The decision I had to make was which work needed coverage and which work could wait. I managed stakeholder expectations around the committed date while working with the team on the immediate gap.
+During a critical delivery, the person responsible for time-sensitive work needed emergency leave. I checked which commitments depended on that person, separated the work that could wait and reviewed who had capacity to cover the urgent tasks.
 
-## 2. When should a lead work alongside a developer?
+**Result.** The urgent work had a new owner during the absence. Stakeholders knew which commitments were still at risk.
 
-When a developer was blocked, I first worked with them to understand where progress had stopped. If the issue was technical, I helped investigate and worked alongside the developer on the fix.
+## 2. Deciding when to join the investigation
 
-When the deadline was at risk, I discussed the timing with stakeholders and continued working with the team toward the original commitment. Asking for more time and trying to meet the deadline were both part of managing that uncertainty.
+When a developer flagged a blocker close to a deadline, we traced where progress stopped and identified the technical issue together. I worked on the fix with them while keeping stakeholders updated.
 
-## 3. When does a task need a different owner?
+**Result.** The team kept working towards the original date while stakeholders considered a request for more time.
 
-A blocked task gave me a reason to investigate. It did not tell me by itself how the individual was performing. I first looked at what support the developer needed. If a critical task still needed someone else to take it forward, I reassigned it.
+## 3. Changing task ownership without prejudging performance
 
-I addressed individual performance concerns separately and privately. The delivery conversation focused on who would take the next step. The individual conversation focused on the concern and what support was needed.
+I first checked whether the developer needed guidance or hands-on help with the task. When another engineer could resolve an urgent issue sooner, I moved the task to that engineer.
 
-## 4. How much help should a new developer get?
+**Result.** The team knew who owned the next action. I discussed any performance concerns privately with the original owner, including what support they needed.
 
-I mentored developers starting their first engineering roles. When they needed help, I worked through blockers with them. My goal was for them to take responsibility for a task independently, including recognising where they needed guidance.
+## 4. Giving new developers independent work
 
-That goal shaped how I approached urgent work. Reassigning a time-sensitive task was one delivery decision. Helping the developer build the ability to own future tasks was an ongoing responsibility.
+I coached developers in their first engineering roles. On early assignments, we worked through blockers together. As they gained experience, I stepped back and asked them to identify where they needed guidance.
 
-## How I apply these ideas in my portfolio
- 
+**Result.** New engineers progressed from guided assignments to owning individual tasks independently.
 
-The following exercises use synthetic data. They are independent examples of the decisions a delivery lead can discuss with engineering and business stakeholders.
+## Independent portfolio exercises
 
-| Decision | Evidence to inspect | Stakeholder question |
-| --- | --- | --- |
-| Keep automatic routing on hold | [Routing evaluation](https://github.com/durgashree03-rgb/intake-platform/blob/main/OPERATIONS.md) | How many requests would still need a person? |
-| Pause a regional switch | [Recovery checks](https://github.com/durgashree03-rgb/regional-recovery/blob/main/CUTOVER.md) | Can the previous writer still change data after the switch? |
+Both labs use synthetic data. The results below apply only to these exercises.
+
+| Decision | Evidence |
+| --- | --- |
+| Should a model route work automatically? | [Intake evaluation](https://github.com/durgashree03-rgb/intake-platform/blob/main/OPERATIONS.md) shows the model abstained on all 12 prompts, including those needing action. I kept automatic routing disabled and retained human review. |
+| Should a regional switch proceed if records changed during validation? | [Recovery exercise](https://github.com/durgashree03-rgb/regional-recovery/blob/main/RACE.md) shows why the original switch stopped in all 30 local trials. A fresh check allowed the switch after the writes finished. |
